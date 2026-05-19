@@ -1,0 +1,14 @@
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\bin\Release\net8.0-windows\FlyingToaster.exe
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\bin\Release\net8.0-windows\FlyingToaster.deps.json
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\bin\Release\net8.0-windows\FlyingToaster.runtimeconfig.json
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\bin\Release\net8.0-windows\FlyingToaster.dll
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\bin\Release\net8.0-windows\FlyingToaster.pdb
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\FlyingToaster.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\FlyingToaster.AssemblyInfoInputs.cache
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\FlyingToaster.AssemblyInfo.cs
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\FlyingToaster.csproj.CoreCompileInputs.cache
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\FlyingToaster.dll
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\refint\FlyingToaster.dll
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\FlyingToaster.pdb
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\FlyingToaster.genruntimeconfig.cache
+C:\Users\mengelbrecht\Desktop\FlyingToaster\FlyingToaster\obj\Release\net8.0-windows\ref\FlyingToaster.dll
